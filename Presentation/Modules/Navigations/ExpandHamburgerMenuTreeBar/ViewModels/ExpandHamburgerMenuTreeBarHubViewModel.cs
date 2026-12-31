@@ -40,9 +40,9 @@ namespace Aksl.Modules.ExpandHamburgerMenuTreeBar.ViewModels
             _dialogViewService = _container.Resolve<IDialogViewService>();
             _menuService = _container.Resolve<IMenuService>();
 
-            SelectedDisplayMode = (Mvvm.SplitViewDisplayMode)SplitViewDisplayMode.CompactInline;
+            SelectedDisplayMode = SplitViewDisplayMode.CompactInline;
             IsPaneOpen = true;
-            SelectedPlacement = (Mvvm.SplitViewPanePlacement)SplitViewPanePlacement.Left;
+            SelectedPlacement = SplitViewPanePlacement.Left;
         }
         #endregion
 

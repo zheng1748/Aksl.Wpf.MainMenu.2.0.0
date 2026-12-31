@@ -29,7 +29,6 @@ namespace Aksl.Modules.MainMenu.ViewModels
         private readonly IEventAggregator _eventAggregator;
         private readonly IDialogViewService _dialogViewService;
         private readonly IMenuService _menuService;
-        //private string _workspaceViewEventName;
         #endregion
 
         #region Constructors
@@ -39,13 +38,6 @@ namespace Aksl.Modules.MainMenu.ViewModels
             _eventAggregator = PrismUnityExtensions.GetEventAggregator();
             _dialogViewService = PrismUnityExtensions.GetDialogViewService();
             _menuService = PrismUnityExtensions.GetMenuService();
-
-            //SelectedDisplayMode = SplitViewDisplayMode.CompactInline;
-            //SelectedPlacement = SplitViewPanePlacement.Left;
-            //IsPaneOpen = true;
-
-            //RegisterActiveContent();
-            //RegisterHamburgerMenuBarPaneOpenEvent();
 
            // CreateHierarchicalMenusViewModelAsync().Await();
         }
