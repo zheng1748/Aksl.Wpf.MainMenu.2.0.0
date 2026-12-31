@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<MenuItem Id="0"
+		  Name="Others"
+		  Title="Root"
+		  Level="0" >
+	<MenuItem Id="5"
+			  Name="OrgChartTry"
+			  Title="OrgChart"
+			  Level="2"
+			  IsCacheable="False"
+			  IconKind="OrganicOutline"
+			  ModuleName="OthersModule"
+		      ViewName="Aksl.Modules.Others.OrgChart.Views.OrgChartView,Aksl.Modules.Others"  >
+	</MenuItem>
+	<MenuItem Id="5"
+		  Name="ConfirmSampler"
+		  Title="Confirm Sample"
+		  Level="2"
+		  IsCacheable="True"
+		  IconKind="ConfirmationNumberOutline"
+		  ModuleName="OthersModule"
+		  ViewName="Aksl.Modules.Others.Views.ConfirmSampleView,Aksl.Modules.Others"  >
+	</MenuItem>
+	<MenuItem Id="5"
+	  Name="LoginPopupSampler"
+	  Title="LoginPopup Sample"
+	  Level="2"
+	  IsCacheable="True"
+	  IconKind="Login"
+	  ModuleName="OthersModule"
+	  ViewName="Aksl.Modules.Others.Views.LoginPopupSampleView,Aksl.Modules.Others"  >
+	</MenuItem>
+</MenuItem>
+
+
