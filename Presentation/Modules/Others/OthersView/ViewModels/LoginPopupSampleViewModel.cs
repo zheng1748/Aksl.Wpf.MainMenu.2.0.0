@@ -130,7 +130,7 @@ namespace Aksl.Modules.Others.ViewModels
         {
             this.PropertyChanged += (sender, e) =>
             {
-                if (sender is ConfirmSampleViewModel)
+                if (sender is LoginPopupSampleViewModel)
                 {
                     if (e.PropertyName == nameof(IsLoading) )
                     {

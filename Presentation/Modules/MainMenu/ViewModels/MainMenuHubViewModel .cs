@@ -1,10 +1,6 @@
 ﻿using Aksl.ActiveContents.ViewModels;
 using Aksl.Dialogs.Services;
 using Aksl.Infrastructure;
-using Aksl.Infrastructure.Events;
-using Aksl.Modules.MainMenu.Views;
-using Aksl.Mvvm;
-using Prism;
 using Prism.Events;
 using Prism.Ioc;
 using Prism.Mvvm;
@@ -12,12 +8,7 @@ using Prism.Regions;
 using Prism.Unity;
 using System;
 using System.Collections.Generic;
-using System.Diagnostics;
-using System.Linq;
 using System.Threading.Tasks;
-using System.Windows;
-using System.Windows.Documents;
-using System.Windows.Media;
 using Unity;
 
 namespace Aksl.Modules.MainMenu.ViewModels

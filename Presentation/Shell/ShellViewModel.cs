@@ -81,7 +81,7 @@ namespace Aksl.Modules.Shell.ViewModels
                 }
                 else
                 {
-                    //ShellActiveContentViewModel.RetsetContentItemByName("LoginView");
+                    ShellActiveContentViewModel.RetsetContentItemByName("LoginView");
                    // ShellActiveContentViewModel.ClearSelectedItem();
                 }
             }, ThreadOption.UIThread, true);

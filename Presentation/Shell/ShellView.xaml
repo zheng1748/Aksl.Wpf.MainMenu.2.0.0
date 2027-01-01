@@ -450,7 +450,7 @@
                     <RowDefinition Height="48" />
                 </Grid.RowDefinitions>
                 <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="200" />
+                    <ColumnDefinition Width="210" />
                     <ColumnDefinition Width="700" />
                     <ColumnDefinition Width="*" />
                     <ColumnDefinition Width="Auto" />
@@ -468,18 +468,18 @@
                            FontSize="18"
                            FontWeight="Black"
                            VerticalAlignment="Center"
-                           Margin="5,0,20,0"
+                           Margin="5,0,10,0"
                            Text="{Binding Title,RelativeSource={RelativeSource Mode=FindAncestor,AncestorType={x:Type Window}}}"
                            Background="{Binding Path=(Grid.Background),RelativeSource={RelativeSource Mode=FindAncestor,AncestorType={x:Type Grid}}}"
                            Foreground="{Binding Path=(Window.Foreground),RelativeSource={RelativeSource Mode=FindAncestor,AncestorType={x:Type Window}}}">
                 </TextBlock>
 
                 <acviews:RandomActiveContentView x:Name="MainMenuActiveContentView"
-                                               Grid.Column="1" 
+                                                 Grid.Column="1"
                                                  WindowChrome.IsHitTestVisibleInChrome="True"
                                                  VerticalAlignment="Center"
-                                                 Margin="0,0,0,0" 
-                                               DataContext="{Binding Path=MainMenuActiveContentViewModel}">
+                                                 Margin="0,0,0,0"
+                                                 DataContext="{Binding Path=MainMenuActiveContentViewModel}">
                     <ContentControl.RenderTransform>
                         <TransformGroup>
                             <ScaleTransform />
@@ -489,9 +489,9 @@
                         </TransformGroup>
                     </ContentControl.RenderTransform>
                 </acviews:RandomActiveContentView>
-                
+
                 <acviews:ActiveContentItemView x:Name="LoginActiveContentView"
-                                                Grid.Column="2"
+                                               Grid.Column="2"
                                                WindowChrome.IsHitTestVisibleInChrome="True"
                                                HorizontalAlignment="Right"
                                                VerticalAlignment="Center"
@@ -518,9 +518,9 @@
                        BorderBrush="#193441" />
 
             <acviews:RandomActiveContentView x:Name="ShellActiveContentView"
-                                       Grid.Row="2"
-                                       Margin="1"
-                                       DataContext="{Binding Path=ShellActiveContentViewModel}">
+                                             Grid.Row="2"
+                                             Margin="1"
+                                             DataContext="{Binding Path=ShellActiveContentViewModel}">
                 <ContentControl.RenderTransform>
                     <TransformGroup>
                         <ScaleTransform />
