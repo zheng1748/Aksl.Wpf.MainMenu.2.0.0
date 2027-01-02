@@ -400,8 +400,8 @@
             <GradientStop Color="#1B000088"
                           Offset="1" />
         </LinearGradientBrush>
-        
-        <SolidColorBrush x:Key="c.MouseOver.Circle.Stroke"
+
+        <SolidColorBrush x:Key="Expander.MouseOver.Circle.Stroke"
                          Color="#FF5593FF" />
         <SolidColorBrush x:Key="Expander.MouseOver.Circle.Fill"
                          Color="#FFF3F9FF" />
