@@ -1,21 +1,9 @@
-﻿using System;
-using System.Collections.ObjectModel;
-using System.Linq;
-using System.Windows.Input;
-using System.Threading.Tasks;
-
-using Prism;
+﻿using Aksl.Infrastructure;
+using Aksl.Toolkit.Controls;
 using Prism.Commands;
 using Prism.Events;
-using Prism.Ioc;
-using Prism.Mvvm;
-using Prism.Regions;
-using Prism.Unity;
-using Unity;
-
-using Aksl.Infrastructure;
-using Aksl.Infrastructure.Events;
-using Aksl.Toolkit.Controls;
+using System.Threading.Tasks;
+using System.Windows.Input;
 
 namespace Aksl.Modules.MenuSub.ViewModels
 {

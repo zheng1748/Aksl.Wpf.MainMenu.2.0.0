@@ -26,17 +26,12 @@ namespace Aksl.Modules.MainMenu
         public void RegisterTypes(IContainerRegistry containerRegistry)
         {
             containerRegistry.RegisterForNavigation<MainMenuHubView>();
-
-           // containerRegistry.RegisterForNavigation<RadarsManagerMenuSubHubView>();
         }
 
         public void OnInitialized(IContainerProvider containerProvider)
         {
             ViewModelLocationProvider.Register(typeof(MainMenuHubView).ToString(),
                                                 () => this._container.Resolve<MainMenuHubViewModel>());
-
-            //ViewModelLocationProvider.Register(typeof(RadarsManagerMenuSubHubView).ToString(),
-            //                                     () => this._container.Resolve<RadarsManagerMenuSubHubViewModel>());
         }
         #endregion
     }
